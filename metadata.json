@@ -1,0 +1,6 @@
+{
+  "name": "Ashen Gate",
+  "description": "A 2.5D dungeon action RPG where you clear ranked gates, allocate stats in the System window, survive the Penalty Zone, and extract defeated bosses into your Shadow Army.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
